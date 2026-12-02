@@ -8,7 +8,7 @@ i2c = board.I2C()
 #BMP388 at address 0x77
 bmp = adafruit_bmp3xx.BMP3XX_I2C(i2c, address=0x77)
 
-print("BMP388 Test Started!")
+print("BMP388 Test Started")
 
 while True:
     pressure = bmp.pressure
